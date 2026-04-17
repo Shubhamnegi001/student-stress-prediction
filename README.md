@@ -9,7 +9,7 @@ A Machine Learning project that predicts student stress levels based on lifestyl
 
 
 ## 🚀 Live Demo
-👉 https://your-streamlit-link.streamlit.app
+👉 https://student-stress-prediction-001.streamlit.app/
 
 ---
 
